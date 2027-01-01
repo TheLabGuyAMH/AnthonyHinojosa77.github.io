@@ -86,7 +86,7 @@ career-site/
 ## Deployment
 
 Hosted on GitHub Pages as a user-root site. Push this repo to `main` of
-`AnthonyHinojosa77/AnthonyHinojosa77.github.io` and Pages serves the repo
+`TheLabGuyAMH/AnthonyHinojosa77.github.io` and Pages serves the repo
 root as-is: `sitemap.xml` and `robots.txt` at the root, `404.html` as the
 not-found page. Do not add a `CNAME` file unless a custom domain is
 configured; it would redirect the github.io URL.
